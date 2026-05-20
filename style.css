@@ -1,0 +1,74 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container{
+    background: #1f1f1f;
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+.password-box{
+    position: relative;
+    width: 100%;
+}
+
+.password-box input{
+    width: 90%;
+    padding: 12px;
+    padding-right: 40px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+}
+
+.eye{
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 20px;
+}
+
+button{
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    background: #00b894;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background: #019875;
+}
+
+#result{
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#suggestion{
+    margin-top: 15px;
+    color: #dfe6e9;
+    font-size: 15px;
+}
